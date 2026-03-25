@@ -1,18 +1,31 @@
 # wbgt-map
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-This project displays a map showing the predicted Wet Bulb Globe Temperature (WBGT) for today across Japan.
+今日の暑さ予測マップ - 環境省暑さ指数(WBGT予測)より
 
-## Demo
-[View the live demo](https://code4fukui.github.io/wbgt-map/)
+**Live demo**: https://code4fukui.github.io/wbgt-map/
 
 ## Features
-- Displays WBGT data on a map of Japan
-- WBGT values are color-coded by level of heat stress
-- Provides the maximum WBGT forecast for the day at each weather station location
 
-## Data / API
-This project uses data from the [Ministry of the Environment's Heat Stroke Prevention Information Site](https://www.wbgt.env.go.jp/wbgt_data.php).
+- CSV data parsing
+
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`LeafletGSI.js`](https://js.sabae.cc/LeafletGSI.js)
+- [`CSV.js`](https://js.sabae.cc/CSV.js)
+- [`DateTime.js`](https://js.sabae.cc/DateTime.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/wbgt-map/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
